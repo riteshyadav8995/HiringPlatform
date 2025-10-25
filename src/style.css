@@ -1,0 +1,82 @@
+/* === ADD THIS NEW CODE === */
+
+/* App Container */
+/* Remove padding from the .App class we made earlier */
+.App {
+  max-width: none;
+  padding: 0;
+}
+
+/* This new class holds the whole app, allowing the navbar to be full-width */
+.App-container {
+  width: 100%;
+}
+
+/* Navbar Styles */
+.navbar {
+  width: 100%;
+  background: #ffffff;
+  padding: 1rem 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box; /* Ensures padding doesn't break width */
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #007bff; /* Using the same primary blue */
+}
+
+.navbar-auth {
+  display: flex;
+  gap: 0.75rem;
+}
+
+/* Dashboard & Job List Styles */
+.dashboard-container {
+  max-width: 900px;
+  margin: 2.5rem auto; /* Center the content */
+  padding: 0 1rem;
+}
+
+.dashboard-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 2rem;
+}
+
+.job-list {
+  display: grid;
+  gap: 1.5rem;
+}
+
+/* Job Listing Card Style */
+.job-listing {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+}
+
+.job-listing:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+}
+
+.job-listing h3 {
+  margin: 0 0 0.25rem 0;
+  color: #333;
+}
+
+.job-listing p {
+  margin: 0;
+  color: #666;
+}
